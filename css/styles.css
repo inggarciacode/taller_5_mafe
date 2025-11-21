@@ -1,0 +1,138 @@
+body {
+  background-color: #0f172a;
+  color: #e2e8f0;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.contenedorimagen{
+    display: flex;
+    justify-content: center;
+    color: orange;
+}
+
+.contenedor-personajes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.tarjetapersonaje {
+  background-color: #1e293b;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.tarjetapersonaje:hover {
+  transform: scale(1.05);
+  background-color: #334155;
+}
+
+.tarjetapersonaje img {
+  width: 180px;
+  height: 220px;
+  object-fit: contain;
+  border-radius: 10px;
+  background-color: #0f172a;
+  padding: 5px;
+}
+
+h3  {
+  margin: 5px 0;
+  font-size: 26px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: left;
+  
+}
+
+h4{
+  color: orange;
+  text-align: left;
+  font-size: 20px;
+  margin-top: -20px;
+
+}
+
+h5{
+  text-align: left;
+
+}
+h2{
+  text-align: left;
+  color: orange;
+}
+
+
+
+
+/* ojo que son los detalles del personaje no me puedo confundir*/
+
+.tarjeta-detalle {
+  display: flex;
+  gap: 20px;
+  background-color: #1e293b;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px;
+}
+
+.imagen-detalle {
+  width: 250px;
+  border-radius: 12px;
+}
+
+.planeta, .transformaciones {
+  background-color: #1e293b;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px;
+}
+
+.tarjetaplaneta {
+  display: flex;
+  gap: 20px;
+  background-color: #0f172a;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.tarjetaplaneta img {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  background-color: #111827;
+  border-radius: 10px;
+}
+
+.texto-destruido {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.texto-vivo {
+  color: #4ade80;
+  font-weight: bold;
+}
+
+.lista-transformaciones {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.transformacion img {
+  width: 120px;
+  border-radius: 10px;
+}
+
+
+
+
+
+
+
